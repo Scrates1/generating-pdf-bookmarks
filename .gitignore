@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+_ocr_tmp/
+_bookmark_render/
+*.tmp
+ocr_cache.json
